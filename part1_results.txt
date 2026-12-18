@@ -1,0 +1,51 @@
+PART I - NAME EMBEDDING ANALYSIS
+=======================================================
+Model: all-MiniLM-L6-v2
+Vector dimension: 384
+Number of people: 4 (1 self + 3 others)
+
+COSINE SIMILARITY MATRIX
+Rows and columns follow this order: Hà Linh Nhi, Đinh Thị Thu Hà, Nguyễn Tiến Hải, Trần Đức Cường
+	Hà Linh Nhi	Đinh Thị Thu Hà	Nguyễn Tiến Hải	Trần Đức Cường
+Hà Linh Nhi	1.000000	0.462118	0.377164	0.247186
+Đinh Thị Thu Hà	0.462118	1.000000	0.500200	0.596449
+Nguyễn Tiến Hải	0.377164	0.500200	1.000000	0.569635
+Trần Đức Cường	0.247186	0.596449	0.569635	1.000000
+
+SIMILARITY TO SELF (descending)
+1. Đinh Thị Thu Hà: 0.462118
+2. Nguyễn Tiến Hải: 0.377164
+3. Trần Đức Cường: 0.247186
+
+Closest name by cosine similarity: Đinh Thị Thu Hà (0.462118)
+
+PCA EXPLAINED VARIANCE
+-----------------------------------
+PCA 2D - PC1: 48.67%
+PCA 2D - PC2: 30.81%
+PCA 2D - Total: 79.48%
+PCA 3D - PC1: 48.67%
+PCA 3D - PC2: 30.81%
+PCA 3D - PC3: 20.52%
+PCA 3D - Total: 100.00%
+
+TSNE RESULTS
+-----------------------------------
+Method: t-SNE
+Original dimension: 384
+Reduced dimension: 2
+Metric: cosine
+Perplexity: 2
+Random state: 42
+Iterations: 1000
+
+Coordinates:
+- Hà Linh Nhi: (-10.431275, 116.326843)
+- Đinh Thị Thu Hà: (88.606766, 40.676369)
+- Nguyễn Tiến Hải: (57.470978, -107.312515)
+- Trần Đức Cường: (133.075760, -42.187611)
+
+Output file:
+- tsne_2d.png
+
+Note: The closest person is determined from the original full-dimensional vectors, not visual distance in PCA or t-SNE plots.
